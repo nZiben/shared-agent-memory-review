@@ -2175,6 +2175,208 @@
       "reason": "Источник опубликованного обзора."
     },
     {
+      "id": "arxiv-2611-37679",
+      "title": "ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory",
+      "authors": [
+        "Kaili Wang",
+        "Ben Stoffelen",
+        "Alejandra Lopez de Aberasturi Gomez",
+        "Diederik M. Roijers",
+        "Ludovic Denoyer",
+        "Joyjit Kundu"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2611.37679v1",
+      "url": "https://arxiv.org/abs/2611.37679v1",
+      "published_at": "2026-11-27",
+      "updated_at": "2026-11-27",
+      "checked_at": "2026-11-30",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-11-30",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2611-30310",
+      "title": "Seeing Together, Acting Apart: Shared Environmental Understanding for Multi-Robot Navigation",
+      "authors": [
+        "Haihong Hao",
+        "Lei Chen",
+        "Mingfei Han",
+        "Chenglong Yan",
+        "Dong An",
+        "Yuqiang Yang",
+        "Changlin Li",
+        "Minghao Guo",
+        "Salman Khan",
+        "Xiaojun Chang"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2611.30310v1",
+      "url": "https://arxiv.org/abs/2611.30310v1",
+      "published_at": "2026-11-23",
+      "updated_at": "2026-11-23",
+      "checked_at": "2026-11-30",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-11-30",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2611-31307",
+      "title": "When Successful Collaboration Becomes an Attack Surface: Insider Memory Poisoning in Multi-Agent Systems",
+      "authors": [
+        "Jihyung Ahn",
+        "Buru Chang"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2611.31307v1",
+      "url": "https://arxiv.org/abs/2611.31307v1",
+      "published_at": "2026-11-22",
+      "updated_at": "2026-11-22",
+      "checked_at": "2026-11-30",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-11-30",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2611-29598",
+      "title": "AEP:Towards Trustworthy Agent Communication, Networking, and Collaboration",
+      "authors": [
+        "Yuhao Wang",
+        "Shengfang Zhai",
+        "Xinyu Zhou",
+        "Guanghao Jin",
+        "Wenjie Qu",
+        "Huichi Zhou",
+        "Hao Liu",
+        "Jiaheng Zhang",
+        "Jun Wang",
+        "Linyi Yang"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2611.29598v1",
+      "url": "https://arxiv.org/abs/2611.29598v1",
+      "published_at": "2026-11-22",
+      "updated_at": "2026-11-22",
+      "checked_at": "2026-11-30",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-11-30",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2611-29262",
+      "title": "Neural Agent Compiler: Learning to Schedule Soft Dependencies",
+      "authors": [
+        "Bo Yan",
+        "Peng Wang",
+        "Zihan Chen",
+        "Ziwen Kan",
+        "Zhen Tan",
+        "Huiyuan Chen",
+        "Bo Sun",
+        "Shuai Shao",
+        "Tianlong Chen",
+        "Song Wang"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2611.29262v1",
+      "url": "https://arxiv.org/abs/2611.29262v1",
+      "published_at": "2026-11-22",
+      "updated_at": "2026-11-22",
+      "checked_at": "2026-11-30",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-11-30",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2611-29062",
+      "title": "HyperHarness: Learning to Generate Personalized Agent Harnesses from User Histories",
+      "authors": [
+        "Zhaoxuan Tan",
+        "Jiachen Zhao",
+        "Jingbo Yang",
+        "Zheyuan Liu",
+        "Chuhan Wang",
+        "Pei Zhou",
+        "Mengting Wan",
+        "Meng Jiang"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2611.29062v1",
+      "url": "https://arxiv.org/abs/2611.29062v1",
+      "published_at": "2026-11-21",
+      "updated_at": "2026-11-21",
+      "checked_at": "2026-11-30",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-11-30",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2611-28420",
+      "title": "Diversity over Scale: Recursive Self-Improvement with Ensembles of Small Open-Weight Models",
+      "authors": [
+        "Navapat Nananukul",
+        "Mayank Kejriwal"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2611.28420v1",
+      "url": "https://arxiv.org/abs/2611.28420v1",
+      "published_at": "2026-11-20",
+      "updated_at": "2026-11-20",
+      "checked_at": "2026-11-30",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-11-30",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
       "id": "arxiv-2611-21847",
       "title": "Inventa: Decentralized Self-Improving Agents for Autonomous Scientific Discovery",
       "authors": [
@@ -2190,7 +2392,7 @@
       "url": "https://arxiv.org/abs/2611.21847v1",
       "published_at": "2026-11-16",
       "updated_at": "2026-11-16",
-      "checked_at": "2026-11-23",
+      "checked_at": "2026-11-30",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2244,7 +2446,7 @@
       "url": "https://arxiv.org/abs/2611.12412v2",
       "published_at": "2026-11-09",
       "updated_at": "2026-11-16",
-      "checked_at": "2026-11-23",
+      "checked_at": "2026-11-30",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2294,7 +2496,7 @@
       "url": "https://arxiv.org/abs/2607.18727v2",
       "published_at": "2026-07-21",
       "updated_at": "2026-11-16",
-      "checked_at": "2026-11-23",
+      "checked_at": "2026-11-30",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2302,6 +2504,32 @@
       ],
       "screening_status": "not_fulltext_reviewed",
       "added_at": "2026-11-23",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2606-18786",
+      "title": "R2D-RL: A RoboCup 2D Soccer Environment for Multi-Agent Reinforcement Learning",
+      "authors": [
+        "Haobin Qin",
+        "Baofeng Zhang",
+        "Hidehisa Akiyama",
+        "Keisuke Fujii"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2606.18786v3",
+      "url": "https://arxiv.org/abs/2606.18786v3",
+      "published_at": "2026-06-17",
+      "updated_at": "2026-11-26",
+      "checked_at": "2026-11-30",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-11-30",
       "decision": "reading_list",
       "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
     }
