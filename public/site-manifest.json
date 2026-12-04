@@ -1,24 +1,24 @@
 {
   "kind": "review-forge-public-site",
   "files": {
-    "app.js": "61a8b10725314875c3f56cd34d82054d2431f7b60fabb8ec7b09e60cc150c097",
-    "data/discovery.json": "0d5db03b8d6635c53540dedf0a79824147ebd284d40b57c6d2d11bc26c1c6b89",
-    "data/library.json": "361fc3bc39075950575de87173768372c0618e4e17438a90c85d72ebe1ce793b",
+    "app.js": "1b1aa4d3b7a86e47df38f43ae04f2485efdbb640682485e96faf3280e2af461c",
+    "data/discovery.json": "ac1dd5737a2c735b82a5600ab040f37f7fbfd2deda243a9a9111ccfcef35df52",
+    "data/library.json": "6b3d89ca0d98522d5dddb4fb9187dca51fc8cbda40ef7508f81cde30c4606f3e",
     "data/reviews/shared-memory/editorial-2026-11-22.2.json": "4284537016fddc74b89d5135f94af18c1c2b533bb17a48799f507959a419dac5",
     "data/reviews/shared-memory/editorial-2026-11-22.3.json": "a5896e07941027478b2182779c6141fbd8d96078629cf0440862bfb39c1d9fd8",
     "data/reviews/shared-memory/editorial-2026-11-22.json": "ece0b9ca6a41ee3203cdaa01cff7a3f19921078cc7b4ffc7ed47367ae93e21d6",
-    "data/search-method.json": "f2de47f8ce54907a5ed1569fa6dcde545235646dacc2464844340287e7c40409",
-    "data/topics/shared-memory.json": "89ce370c29935d42cfcbc948b3f21559a4efbc0a24f771c894108c91c2b335da",
-    "exports/reading-lists/shared-memory/references.bib": "41adb83281d6103d84e883ffe17d96d08acc5b07495e3d226d6d348e48c3cf4e",
+    "data/search-method.json": "81d5bad227a7a1266151908e4e6dc8fba328a859b295daf5e5ee53f6849c26a4",
+    "data/topics/shared-memory.json": "4373327ab3abec22e8378277334bd77bb65e39840e52c687c540f48bac87da9f",
+    "exports/reading-lists/shared-memory/references.bib": "dd354de70bc99ac147ae99ac103bb38ae160a9e14816711826e868294cae59ef",
     "exports/shared-memory/editorial-2026-11-22/index.html": "d67b1caf25f2d12c5cd31f970a9008d7e948dfc61c81d656c94fb564662d9239",
     "exports/shared-memory/editorial-2026-11-22/references.bib": "7b8bc37f1d3ac665a2ecb04866cbee9552e792faf7860c3d04b4a9ef74a89e4e",
     "exports/shared-memory/editorial-2026-11-22.2/index.html": "aa0f472e99e30e834f2180ab976996bc5cbc4b80415d6871acf6a51f6dfa3e12",
     "exports/shared-memory/editorial-2026-11-22.2/references.bib": "8808962539cae20351c01cfbaa63786f1f2efcf84987b5312653f6ebe25eff2a",
     "exports/shared-memory/editorial-2026-11-22.3/index.html": "65d37f0a63199a92f5dbf16a5ced4e38eb2cc50beb32f39e3b0131341a11ef8c",
     "exports/shared-memory/editorial-2026-11-22.3/references.bib": "0dcfdab8eb3f79b0d03c3dbe260e641f67c643f53ea03b599c00e45b39aa8457",
-    "index.html": "d824e3b2fc94fef7bfd46ecb1d5207ef4926cb60c76a06940df4e7146fc288ca",
+    "index.html": "757d28f04efaf6671c00c32bbd0b62b840b4c5de3686482da4fbddf3089ac5d2",
     "mark.svg": "0b0223a5be0c67a3c8fe3c9a78cc817a8a4fda609ca495427aede09f1f185bfb",
-    "related.html": "fc4071746a138a5ebdc18ec644055fb8aa4634e8691abae2a019eca961487307",
-    "style.css": "b286f3584f978b218543fdc50b774bf4f0ea52be39847421dd7dda7fe452dd35"
+    "related.html": "27b61e0053a1b72af9b1aae7f95662fab658f2a499b2ee364418dce7157abfb2",
+    "style.css": "3ff2d9590e7a36c8156c93889b0c7c44efb58f0a751d674bbd3ddec97fa8f529"
   }
 }

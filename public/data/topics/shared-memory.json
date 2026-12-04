@@ -2175,6 +2175,144 @@
       "reason": "Источник опубликованного обзора."
     },
     {
+      "id": "arxiv-2612-04332",
+      "title": "FlashRetrieve: Ultrafast and High-Throughput Sparse Retrieval using GPU Acceleration",
+      "authors": [
+        "Sean MacAvaney",
+        "Maik Fröbe",
+        "Ferdinand Schlatt",
+        "Antonio Mallia",
+        "Benno Stein",
+        "Nicola Tonellotto"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2612.04332v1",
+      "url": "https://arxiv.org/abs/2612.04332v1",
+      "published_at": "2026-12-02",
+      "updated_at": "2026-12-02",
+      "checked_at": "2026-12-04",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-04",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2611-41382",
+      "title": "Deterministic Conflict Resolution for Shared Memory in Multi-Agent LLM Systems",
+      "authors": [
+        "Maryem Jlassi",
+        "Hadi Hasan",
+        "Ali Chehab"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2611.41382v1",
+      "url": "https://arxiv.org/abs/2611.41382v1",
+      "published_at": "2026-11-30",
+      "updated_at": "2026-11-30",
+      "checked_at": "2026-12-04",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-04",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2611-40661",
+      "title": "CoreFi: A Core Calculus for Embedded Systems with Bounded Shared-Memory Channels",
+      "authors": [
+        "Yan Liu",
+        "Alex Potanin"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2611.40661v1",
+      "url": "https://arxiv.org/abs/2611.40661v1",
+      "published_at": "2026-11-30",
+      "updated_at": "2026-11-30",
+      "checked_at": "2026-12-04",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-04",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2611-39847",
+      "title": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop",
+      "authors": [
+        "Bowen Fang",
+        "Xiaobin Wang",
+        "Tianshu Xiao",
+        "Kangning Zhang",
+        "Xiaoqing Zhang",
+        "Liang Wang",
+        "Xiaonan Shi",
+        "Junming Chen",
+        "Pengjun Xie"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2611.39847v2",
+      "url": "https://arxiv.org/abs/2611.39847v2",
+      "published_at": "2026-11-29",
+      "updated_at": "2026-12-02",
+      "checked_at": "2026-12-04",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-04",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2611-39556",
+      "title": "MMDA-BCST: Micro-Scale Searching Multi-Agent Data Augmentation for Biologically Consistent Spatial Transcriptomics Prediction",
+      "authors": [
+        "Fangqing Liu",
+        "Lingshuang Tang",
+        "Yingrui Chen",
+        "Ziyu Ning",
+        "Chenyi Xie",
+        "Qingling Zhang",
+        "Baoxiong Zhuang",
+        "Han Huang"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2611.39556v1",
+      "url": "https://arxiv.org/abs/2611.39556v1",
+      "published_at": "2026-11-29",
+      "updated_at": "2026-11-29",
+      "checked_at": "2026-12-04",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-04",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
       "id": "arxiv-2611-37679",
       "title": "ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory",
       "authors": [
@@ -2187,11 +2325,11 @@
       ],
       "year": 2026,
       "doi": "",
-      "arxiv_id": "2611.37679v1",
-      "url": "https://arxiv.org/abs/2611.37679v1",
+      "arxiv_id": "2611.37679v2",
+      "url": "https://arxiv.org/abs/2611.37679v2",
       "published_at": "2026-11-27",
-      "updated_at": "2026-11-27",
-      "checked_at": "2026-11-30",
+      "updated_at": "2026-12-03",
+      "checked_at": "2026-12-04",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2223,7 +2361,7 @@
       "url": "https://arxiv.org/abs/2611.30310v1",
       "published_at": "2026-11-23",
       "updated_at": "2026-11-23",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-04",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2522,7 +2660,7 @@
       "url": "https://arxiv.org/abs/2606.18786v3",
       "published_at": "2026-06-17",
       "updated_at": "2026-11-26",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-04",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
