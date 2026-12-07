@@ -1,10 +1,75 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-04",
-  "through": "2026-12-04",
+  "checked_at": "2026-12-07",
+  "through": "2026-12-07",
   "method": "Retained initial bounded corpus plus incremental, paginated arXiv submission/update discovery with a seven-day overlap. Explicit title/abstract filters; metadata-only candidates. No automatic scientific synthesis or review changes.",
   "topics": {
     "shared-memory": [
+      {
+        "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+        "authors": [
+          "Qiushi Lyu",
+          "Qianlan Yang",
+          "Ziqi Pang",
+          "Dongxu Li",
+          "Wentao Wu",
+          "Aleksei Timofeev",
+          "Zhe Gan",
+          "Yu-Xiong Wang",
+          "Liang-Yan Gui"
+        ],
+        "year": 2026,
+        "arxiv_id": "2612.07981v1",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2612.07981v1",
+        "id": "arxiv-2612-07981",
+        "published_at": "2026-12-04",
+        "updated_at": "2026-12-04",
+        "checked_at": "2026-12-07",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-12-07"
+      },
+      {
+        "title": "WeaveProfiler: Automated Intra-Kernel GPU Profiling for Modern AI Workloads",
+        "authors": [
+          "Ziyu Huang",
+          "Antian Liang",
+          "Tianwei Qiao",
+          "Sicheng He",
+          "Hongzhe Yan",
+          "Weihan Zeng",
+          "Xinhao Luo",
+          "Zihan Liu",
+          "Minyi Guo",
+          "Shixuan Sun",
+          "Xuefeng Liu",
+          "Chao Jiang",
+          "Limin Xiao",
+          "Weifeng Zhang",
+          "Qingyun Chen",
+          "Jingwen Leng"
+        ],
+        "year": 2026,
+        "arxiv_id": "2612.06990v1",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2612.06990v1",
+        "id": "arxiv-2612-06990",
+        "published_at": "2026-12-04",
+        "updated_at": "2026-12-04",
+        "checked_at": "2026-12-07",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-12-07"
+      },
       {
         "title": "FlashRetrieve: Ultrafast and High-Throughput Sparse Retrieval using GPU Acceleration",
         "authors": [
@@ -22,7 +87,7 @@
         "id": "arxiv-2612-04332",
         "published_at": "2026-12-02",
         "updated_at": "2026-12-02",
-        "checked_at": "2026-12-04",
+        "checked_at": "2026-12-07",
         "coverage": "metadata_only",
         "verification": "arxiv_metadata",
         "screening_status": "not_fulltext_reviewed",
@@ -45,7 +110,7 @@
         "id": "arxiv-2611-41382",
         "published_at": "2026-11-30",
         "updated_at": "2026-11-30",
-        "checked_at": "2026-12-04",
+        "checked_at": "2026-12-07",
         "coverage": "metadata_only",
         "verification": "arxiv_metadata",
         "screening_status": "not_fulltext_reviewed",
@@ -67,7 +132,7 @@
         "id": "arxiv-2611-40661",
         "published_at": "2026-11-30",
         "updated_at": "2026-11-30",
-        "checked_at": "2026-12-04",
+        "checked_at": "2026-12-07",
         "coverage": "metadata_only",
         "verification": "arxiv_metadata",
         "screening_status": "not_fulltext_reviewed",
@@ -96,7 +161,7 @@
         "id": "arxiv-2611-39847",
         "published_at": "2026-11-29",
         "updated_at": "2026-12-02",
-        "checked_at": "2026-12-04",
+        "checked_at": "2026-12-07",
         "coverage": "metadata_only",
         "verification": "arxiv_metadata",
         "screening_status": "not_fulltext_reviewed",
@@ -124,7 +189,7 @@
         "id": "arxiv-2611-39556",
         "published_at": "2026-11-29",
         "updated_at": "2026-11-29",
-        "checked_at": "2026-12-04",
+        "checked_at": "2026-12-07",
         "coverage": "metadata_only",
         "verification": "arxiv_metadata",
         "screening_status": "not_fulltext_reviewed",
@@ -150,7 +215,7 @@
         "id": "arxiv-2611-37679",
         "published_at": "2026-11-27",
         "updated_at": "2026-12-03",
-        "checked_at": "2026-12-04",
+        "checked_at": "2026-12-07",
         "coverage": "metadata_only",
         "verification": "arxiv_metadata",
         "screening_status": "not_fulltext_reviewed",
@@ -499,83 +564,71 @@
       "topic": "shared-memory",
       "strategy": "recent",
       "label": "Incremental submittedDate",
-      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22shared+memory%22+OR+all%3A%22collaborative+memory%22+OR+all%3A%22memory+sharing%22%29+AND+%28all%3A%22agent%22+OR+all%3A%22agents%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202612042359%5D+AND+submittedDate%3A%5B202611230000+TO+202612042359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
-      "returned": 9,
-      "eligible_returned": 7,
-      "total_matches": 9,
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22shared+memory%22+OR+all%3A%22collaborative+memory%22+OR+all%3A%22memory+sharing%22%29+AND+%28all%3A%22agent%22+OR+all%3A%22agents%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202612072359%5D+AND+submittedDate%3A%5B202611270000+TO+202612072359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "returned": 8,
+      "eligible_returned": 8,
+      "total_matches": 8,
       "truncated": false,
-      "scope_excluded": 2,
-      "scope_excluded_ids": [
-        "2611.36283v1",
-        "2611.29877v1"
-      ],
-      "response_sha256": "fbaa2f41a451bdcfcad21a73af631ff8ed62d304d56c011428c7e52f6b9fe196",
+      "scope_excluded": 0,
+      "scope_excluded_ids": [],
+      "response_sha256": "0865f4ead91bed59a57b0fa5ed78908b660ecae0e1fd52ed4b1b74542579d7f1",
       "incremental": true,
       "complete": true,
-      "window_start": "2026-11-23",
+      "window_start": "2026-11-27",
       "page": 0
     },
     {
       "topic": "shared-memory",
       "strategy": "recent",
       "label": "Incremental lastUpdatedDate",
-      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22shared+memory%22+OR+all%3A%22collaborative+memory%22+OR+all%3A%22memory+sharing%22%29+AND+%28all%3A%22agent%22+OR+all%3A%22agents%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202612042359%5D&start=0&max_results=100&sortBy=lastUpdatedDate&sortOrder=descending",
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22shared+memory%22+OR+all%3A%22collaborative+memory%22+OR+all%3A%22memory+sharing%22%29+AND+%28all%3A%22agent%22+OR+all%3A%22agents%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202612072359%5D&start=0&max_results=100&sortBy=lastUpdatedDate&sortOrder=descending",
       "returned": 100,
       "eligible_returned": 8,
-      "total_matches": 189,
+      "total_matches": 191,
       "truncated": false,
-      "scope_excluded": 3,
-      "scope_excluded_ids": [
-        "2611.36283v1",
-        "2605.23986v4",
-        "2611.29877v1"
-      ],
-      "response_sha256": "8858742666cc7305e1363e5385fac67b2c7e99ebd06b1ac12dbc11618291ea42",
+      "scope_excluded": 0,
+      "scope_excluded_ids": [],
+      "response_sha256": "35e69815cda64eef5bd4349ccc1d1b34c7fdccc53fe9250ff068c681e38a6862",
       "incremental": true,
       "complete": true,
-      "window_start": "2026-11-23",
+      "window_start": "2026-11-27",
       "page": 0
     }
   ],
   "coverage": {
     "shared-memory": {
-      "papers": 19,
+      "papers": 21,
       "first_year": null,
       "last_year": null,
       "years": {
-        "2026": 19
+        "2026": 21
       },
       "groups": {
         "relevance": 0,
-        "recent": 19,
+        "recent": 21,
         "earlier": 0,
         "evaluation": 0
       },
       "note": "Automatic candidate scan not yet run for this new focus; reviewed sources are in its review.",
       "first_publication": "2026-06-17",
-      "last_publication": "2026-12-02",
+      "last_publication": "2026-12-04",
       "systematic_search_complete": false,
       "full_text_reviewed": 0
     }
   },
-  "plan_sha256": "49bb756d0ee3d7da7f0f9a003bbd44617b9ec6f2221ad405d6e653967e8de01d",
+  "plan_sha256": "0f5466d744e7c2676f746631bcafcaffe0dafbe71924d12eb7d650078b40ec36",
   "last_update": {
-    "checked_at": "2026-12-04",
-    "window_start": "2026-11-23",
+    "checked_at": "2026-12-07",
+    "window_start": "2026-11-27",
     "topics": {
       "shared-memory": {
-        "added": 5,
-        "updated": 1,
+        "added": 2,
+        "updated": 0,
         "added_ids": [
-          "2611.39556",
-          "2611.39847",
-          "2611.40661",
-          "2611.41382",
-          "2612.04332"
+          "2612.06990",
+          "2612.07981"
         ],
-        "updated_ids": [
-          "2611.37679"
-        ]
+        "updated_ids": []
       }
     }
   }

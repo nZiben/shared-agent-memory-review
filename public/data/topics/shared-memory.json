@@ -2175,6 +2175,75 @@
       "reason": "Источник опубликованного обзора."
     },
     {
+      "id": "arxiv-2612-07981",
+      "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+      "authors": [
+        "Qiushi Lyu",
+        "Qianlan Yang",
+        "Ziqi Pang",
+        "Dongxu Li",
+        "Wentao Wu",
+        "Aleksei Timofeev",
+        "Zhe Gan",
+        "Yu-Xiong Wang",
+        "Liang-Yan Gui"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2612.07981v1",
+      "url": "https://arxiv.org/abs/2612.07981v1",
+      "published_at": "2026-12-04",
+      "updated_at": "2026-12-04",
+      "checked_at": "2026-12-07",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-07",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2612-06990",
+      "title": "WeaveProfiler: Automated Intra-Kernel GPU Profiling for Modern AI Workloads",
+      "authors": [
+        "Ziyu Huang",
+        "Antian Liang",
+        "Tianwei Qiao",
+        "Sicheng He",
+        "Hongzhe Yan",
+        "Weihan Zeng",
+        "Xinhao Luo",
+        "Zihan Liu",
+        "Minyi Guo",
+        "Shixuan Sun",
+        "Xuefeng Liu",
+        "Chao Jiang",
+        "Limin Xiao",
+        "Weifeng Zhang",
+        "Qingyun Chen",
+        "Jingwen Leng"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2612.06990v1",
+      "url": "https://arxiv.org/abs/2612.06990v1",
+      "published_at": "2026-12-04",
+      "updated_at": "2026-12-04",
+      "checked_at": "2026-12-07",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-07",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
       "id": "arxiv-2612-04332",
       "title": "FlashRetrieve: Ultrafast and High-Throughput Sparse Retrieval using GPU Acceleration",
       "authors": [
@@ -2191,7 +2260,7 @@
       "url": "https://arxiv.org/abs/2612.04332v1",
       "published_at": "2026-12-02",
       "updated_at": "2026-12-02",
-      "checked_at": "2026-12-04",
+      "checked_at": "2026-12-07",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2216,7 +2285,7 @@
       "url": "https://arxiv.org/abs/2611.41382v1",
       "published_at": "2026-11-30",
       "updated_at": "2026-11-30",
-      "checked_at": "2026-12-04",
+      "checked_at": "2026-12-07",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2240,7 +2309,7 @@
       "url": "https://arxiv.org/abs/2611.40661v1",
       "published_at": "2026-11-30",
       "updated_at": "2026-11-30",
-      "checked_at": "2026-12-04",
+      "checked_at": "2026-12-07",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2271,7 +2340,7 @@
       "url": "https://arxiv.org/abs/2611.39847v2",
       "published_at": "2026-11-29",
       "updated_at": "2026-12-02",
-      "checked_at": "2026-12-04",
+      "checked_at": "2026-12-07",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2301,7 +2370,7 @@
       "url": "https://arxiv.org/abs/2611.39556v1",
       "published_at": "2026-11-29",
       "updated_at": "2026-11-29",
-      "checked_at": "2026-12-04",
+      "checked_at": "2026-12-07",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2329,7 +2398,7 @@
       "url": "https://arxiv.org/abs/2611.37679v2",
       "published_at": "2026-11-27",
       "updated_at": "2026-12-03",
-      "checked_at": "2026-12-04",
+      "checked_at": "2026-12-07",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [

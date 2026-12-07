@@ -47,18 +47,18 @@
       "has_review": true,
       "snapshot_id": "editorial-2026-11-22.3",
       "review_papers": 100,
-      "papers": 118,
-      "bibliography_checked_at": "2026-12-04",
+      "papers": 120,
+      "bibliography_checked_at": "2026-12-07",
       "bibliography_coverage": {
-        "count": 18,
+        "count": 20,
         "first_year": 2026,
         "last_year": 2026,
         "years": {
-          "2026": 18
+          "2026": 20
         },
         "groups": {
           "relevance": 0,
-          "recent": 18,
+          "recent": 20,
           "earlier": 0,
           "evaluation": 0
         },
@@ -67,18 +67,13 @@
         "truncated_searches": 0
       },
       "discovery": {
-        "added": 5,
-        "updated": 1,
+        "added": 2,
+        "updated": 0,
         "added_ids": [
-          "2611.39556",
-          "2611.39847",
-          "2611.40661",
-          "2611.41382",
-          "2612.04332"
+          "2612.06990",
+          "2612.07981"
         ],
-        "updated_ids": [
-          "2611.37679"
-        ]
+        "updated_ids": []
       },
       "updated_at": "2026-11-22"
     }

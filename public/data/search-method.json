@@ -1,47 +1,40 @@
 {
-  "checked_at": "2026-12-04",
+  "checked_at": "2026-12-07",
   "method": "Retained initial bounded corpus plus incremental, paginated arXiv submission/update discovery with a seven-day overlap. Explicit title/abstract filters; metadata-only candidates. No automatic scientific synthesis or review changes.",
-  "plan_sha256": "49bb756d0ee3d7da7f0f9a003bbd44617b9ec6f2221ad405d6e653967e8de01d",
+  "plan_sha256": "0f5466d744e7c2676f746631bcafcaffe0dafbe71924d12eb7d650078b40ec36",
   "searches": [
     {
       "topic": "shared-memory",
       "strategy": "recent",
       "label": "Incremental submittedDate",
-      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22shared+memory%22+OR+all%3A%22collaborative+memory%22+OR+all%3A%22memory+sharing%22%29+AND+%28all%3A%22agent%22+OR+all%3A%22agents%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202612042359%5D+AND+submittedDate%3A%5B202611230000+TO+202612042359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
-      "returned": 9,
-      "eligible_returned": 7,
-      "total_matches": 9,
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22shared+memory%22+OR+all%3A%22collaborative+memory%22+OR+all%3A%22memory+sharing%22%29+AND+%28all%3A%22agent%22+OR+all%3A%22agents%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202612072359%5D+AND+submittedDate%3A%5B202611270000+TO+202612072359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "returned": 8,
+      "eligible_returned": 8,
+      "total_matches": 8,
       "truncated": false,
-      "scope_excluded": 2,
-      "scope_excluded_ids": [
-        "2611.36283v1",
-        "2611.29877v1"
-      ],
-      "response_sha256": "fbaa2f41a451bdcfcad21a73af631ff8ed62d304d56c011428c7e52f6b9fe196",
+      "scope_excluded": 0,
+      "scope_excluded_ids": [],
+      "response_sha256": "0865f4ead91bed59a57b0fa5ed78908b660ecae0e1fd52ed4b1b74542579d7f1",
       "incremental": true,
       "complete": true,
-      "window_start": "2026-11-23",
+      "window_start": "2026-11-27",
       "page": 0
     },
     {
       "topic": "shared-memory",
       "strategy": "recent",
       "label": "Incremental lastUpdatedDate",
-      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22shared+memory%22+OR+all%3A%22collaborative+memory%22+OR+all%3A%22memory+sharing%22%29+AND+%28all%3A%22agent%22+OR+all%3A%22agents%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202612042359%5D&start=0&max_results=100&sortBy=lastUpdatedDate&sortOrder=descending",
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22shared+memory%22+OR+all%3A%22collaborative+memory%22+OR+all%3A%22memory+sharing%22%29+AND+%28all%3A%22agent%22+OR+all%3A%22agents%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202612072359%5D&start=0&max_results=100&sortBy=lastUpdatedDate&sortOrder=descending",
       "returned": 100,
       "eligible_returned": 8,
-      "total_matches": 189,
+      "total_matches": 191,
       "truncated": false,
-      "scope_excluded": 3,
-      "scope_excluded_ids": [
-        "2611.36283v1",
-        "2605.23986v4",
-        "2611.29877v1"
-      ],
-      "response_sha256": "8858742666cc7305e1363e5385fac67b2c7e99ebd06b1ac12dbc11618291ea42",
+      "scope_excluded": 0,
+      "scope_excluded_ids": [],
+      "response_sha256": "35e69815cda64eef5bd4349ccc1d1b34c7fdccc53fe9250ff068c681e38a6862",
       "incremental": true,
       "complete": true,
-      "window_start": "2026-11-23",
+      "window_start": "2026-11-27",
       "page": 0
     }
   ]
