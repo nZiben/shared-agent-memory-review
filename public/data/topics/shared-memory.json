@@ -2175,6 +2175,84 @@
       "reason": "Источник опубликованного обзора."
     },
     {
+      "id": "arxiv-2612-13627",
+      "title": "Blaze: Portable ML Compilation From Plain Loops for Humans and Agents",
+      "authors": [
+        "Manjeet Singh"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2612.13627v1",
+      "url": "https://arxiv.org/abs/2612.13627v1",
+      "published_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "checked_at": "2026-12-14",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-14",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2612-13607",
+      "title": "TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale",
+      "authors": [
+        "Dongha Yoon",
+        "Junesoo Kang",
+        "Younghoon Min",
+        "Hoshik Kim",
+        "Sam H. Noh",
+        "Jongryool Kim"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2612.13607v1",
+      "url": "https://arxiv.org/abs/2612.13607v1",
+      "published_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "checked_at": "2026-12-14",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-14",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2612-08518",
+      "title": "EverWorld: Explore, Interact, and Revisit a Persistent World in Long-Horizon Video Generation",
+      "authors": [
+        "Zongli Ye",
+        "Youyu Chen",
+        "Mingyuan Zhang",
+        "Dave Zhenyu Chen",
+        "Xiangyu Yue"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2612.08518v1",
+      "url": "https://arxiv.org/abs/2612.08518v1",
+      "published_at": "2026-12-05",
+      "updated_at": "2026-12-05",
+      "checked_at": "2026-12-14",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-14",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
       "id": "arxiv-2612-07981",
       "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
       "authors": [
@@ -2194,7 +2272,7 @@
       "url": "https://arxiv.org/abs/2612.07981v1",
       "published_at": "2026-12-04",
       "updated_at": "2026-12-04",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-14",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2232,7 +2310,7 @@
       "url": "https://arxiv.org/abs/2612.06990v1",
       "published_at": "2026-12-04",
       "updated_at": "2026-12-04",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-14",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2260,7 +2338,7 @@
       "url": "https://arxiv.org/abs/2612.04332v1",
       "published_at": "2026-12-02",
       "updated_at": "2026-12-02",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-14",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2285,7 +2363,7 @@
       "url": "https://arxiv.org/abs/2611.41382v1",
       "published_at": "2026-11-30",
       "updated_at": "2026-11-30",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-14",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2309,7 +2387,7 @@
       "url": "https://arxiv.org/abs/2611.40661v1",
       "published_at": "2026-11-30",
       "updated_at": "2026-11-30",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-14",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2340,7 +2418,7 @@
       "url": "https://arxiv.org/abs/2611.39847v2",
       "published_at": "2026-11-29",
       "updated_at": "2026-12-02",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-14",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2398,7 +2476,7 @@
       "url": "https://arxiv.org/abs/2611.37679v2",
       "published_at": "2026-11-27",
       "updated_at": "2026-12-03",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-14",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2406,6 +2484,48 @@
       ],
       "screening_status": "not_fulltext_reviewed",
       "added_at": "2026-11-30",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2611-33144",
+      "title": "PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents",
+      "authors": [
+        "Feixiang Ruan",
+        "Guodong Lv",
+        "Kewei Zhang",
+        "Wenbo Huang",
+        "Yintianrun Zhang",
+        "Qiang Wang",
+        "Ruiyang Si",
+        "Shunyu Yang",
+        "Shulong Jiang",
+        "Weicheng Duan",
+        "Rui Ni",
+        "Jianxin Bi",
+        "Lekai Wang",
+        "Yuze Fan",
+        "Haobo Li",
+        "Zeliang Fu",
+        "Jiankun Zhang",
+        "Duomin Wang",
+        "Enze Xie",
+        "Daquan Zhou"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2611.33144v2",
+      "url": "https://arxiv.org/abs/2611.33144v2",
+      "published_at": "2026-11-24",
+      "updated_at": "2026-12-09",
+      "checked_at": "2026-12-14",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-14",
       "decision": "reading_list",
       "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
     },
